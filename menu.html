@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Tadka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">DESI TADKA</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-btn">Call: 0300-1234567</div>
+    </header>
+
+    <h2 class="section-title" id="menu">Our Menu</h2>
+    <p class="section-sub">Select Your Favourite Dish</p>
+
+    <div class="container">
+        <div class="card">
+            <div class="emoji">&#127835;</div>
+            <h3>Chicken Biryani</h3>
+            <div class="price">Rs. 350</div>
+            <label class="checkbox-row" for="biryani">
+                <input type="checkbox" id="biryani" class="food-check" value="350" data-name="Chicken Biryani">
+                Select
+            </label>
+        </div>
+        <div class="card">
+            <div class="emoji">&#127836;</div>
+            <h3>Chicken Karahi</h3>
+            <div class="price">Rs. 850</div>
+            <label class="checkbox-row" for="karahi">
+                <input type="checkbox" id="karahi" class="food-check" value="850" data-name="Chicken Karahi">
+                Select
+            </label>
+        </div>
+        <div class="card">
+            <div class="emoji">&#127841;</div>
+            <h3>BBQ Platter</h3>
+            <div class="price">Rs. 1200</div>
+            <label class="checkbox-row" for="bbq">
+                <input type="checkbox" id="bbq" class="food-check" value="1200" data-name="BBQ Platter">
+                Select
+            </label>
+        </div>
+        <div class="card">
+            <div class="emoji">&#127828;</div>
+            <h3>Zinger Burger</h3>
+            <div class="price">Rs. 450</div>
+            <label class="checkbox-row" for="burger">
+                <input type="checkbox" id="burger" class="food-check" value="450" data-name="Zinger Burger">
+                Select
+            </label>
+        </div>
+        <div class="card">
+            <div class="emoji">&#129380;</div>
+            <h3>Cold Drink</h3>
+            <div class="price">Rs. 120</div>
+            <label class="checkbox-row" for="drink">
+                <input type="checkbox" id="drink" class="food-check" value="120" data-name="Cold Drink">
+                Select
+            </label>
+        </div>
+    </div>
+
+    <div id="cart">
+        <h2 id="order">Your Order</h2>
+        <input type="text" id="custName" placeholder="Enter Your Name">
+        <input type="text" id="custAddress" placeholder="Enter Your Address">
+        <input type="text" id="custPhone" placeholder="Enter Your Phone Number">
+        <h3 class="payment-title">Payment Method</h3>
+        <div class="payment-box">
+            <label for="cash">
+                <input type="radio" id="cash" name="payment" value="Cash on Delivery" checked>
+                Cash on Delivery
+            </label>
+            <label for="jazzcash">
+                <input type="radio" id="jazzcash" name="payment" value="JazzCash">
+                JazzCash
+            </label>
+            <label for="card">
+                <input type="radio" id="card" name="payment" value="Card">
+                Card
+            </label>
+        </div>
+        <button onclick="placeOrder()">Place Order</button>
+        <div id="bill"></div>
+    </div>
+
+    <footer>
+        © 2026 Desi Tadka | Made For Assignment
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
